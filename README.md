@@ -23,7 +23,7 @@ Tools: Arduino IDE, Git, GitHub, Microsoft Office
 1. ESP32-CAM Web Server
 2. IoT Based Surveillance Car
 3. Bluetooth Controlled Smart Fan
-4. Smart Surveillance and Rescue Rover (KPR)
+4. Smart Surveillance and Rescue Rover 
 5. Underground Mine Safety Rescue Rover
 6. Mini Radar System
 
