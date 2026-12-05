@@ -1,50 +1,49 @@
 # Karuppasamy Azhagar
 
-### Electronics and Communication Engineering Graduate | Embedded Systems | IoT & Robotics
+### Second-Year B.E. Electronics and Communication Engineering Student | Embedded Systems | IoT
 
-I am an Electronics and Communication Engineering (ECE) graduate focused on embedded systems, microcontrollers, firmware development and IoT-based applications. I build hands-on projects that combine hardware, sensors, wireless connectivity and browser-based interfaces.
+I am a second-year Electronics and Communication Engineering student interested in embedded systems, microcontrollers, IoT and robotics. I enjoy learning by building practical projects that connect electronic hardware, sensors and software. My current focus is on Arduino and ESP32-based development, hardware interfacing and improving my firmware and debugging skills.
 
 ---
 
-## Technical Skills & Knowledge
+## Technical Skills
 
-| Category | Skills / Concepts |
+| Category | Skills |
 |---|---|
-| Programming | C, Embedded C fundamentals, Arduino programming |
-| Microcontroller platforms | Arduino UNO, Arduino Nano, ESP32, ESP32-CAM, ESP32-S3 |
-| Microcontroller fundamentals | GPIO, ADC, PWM |
-| Communication protocols | UART, I²C, SPI, CAN fundamentals, Wi-Fi, Bluetooth |
-| Hardware interfacing | Sensor interfacing, servo motors, DC motors, motor drivers, displays |
-| Web | HTML fundamentals |
-| Development tools | Arduino IDE, Git, GitHub |
+| Programming | C, Arduino programming |
+| Microcontroller platforms | Arduino UNO, Arduino Nano, ESP32, ESP32-CAM |
+| Microcontroller fundamentals | GPIO, ADC and PWM – basic working knowledge |
+| Communication protocols | UART and I²C – working knowledge; SPI and CAN – basic familiarity |
+| Hardware interfacing | Sensors, servo motors, DC motors, motor drivers and displays |
+| Web technologies | HTML – basic knowledge |
+| Development tools | Arduino IDE, Git and GitHub |
 
-## Hands-on Project Experience
+## Project Experience
 
-- Arduino- and ESP32-based hardware prototyping.
-- ESP32-CAM camera streaming and web-server applications.
-- Sensor, servo, DC motor and motor-driver interfacing.
-- Browser-based interfaces for controlling and monitoring hardware.
-- Hardware–software integration through robotics and IoT prototypes.
+- Built and tested Arduino- and ESP32-based electronics prototypes.
+- Worked with ESP32-CAM image streaming and web-server functionality.
+- Interfaced sensors, servo motors, DC motors and motor-driver modules.
+- Developed simple browser-based controls for hardware prototypes.
+- Practised hardware–software integration through IoT and robotics projects.
 
 ## Featured Projects
 
-| # | Project | Platform / Focus |
+| # | Project | Technologies / Focus |
 |---|---|---|
 | 01 | [Ultrasonic Mini Radar](https://github.com/Karuppasamy-Azhagar/arduino-mini-radar) | Arduino UNO · HC-SR04 · Servo scanning · Processing visualization |
 | 02 | [ESP32-CAM Web Server](https://github.com/Karuppasamy-Azhagar/esp32-cam-web-server) | ESP32-CAM · Wi-Fi camera streaming · Browser interface |
 | 03 | [IoT Surveillance Car](https://github.com/Karuppasamy-Azhagar/esp32-iot-surveillance-car) | ESP32-CAM · Remote movement control · Camera pan/tilt |
 | 04 | [Bluetooth Smart Fan](https://github.com/Karuppasamy-Azhagar/bluetooth-smart-fan) | Arduino · Bluetooth control · Relay · TFT display |
-| 05 | [IoT Based Smart Surveillance and Rescue Rover](https://github.com/Karuppasamy-Azhagar/smart-surveillance-rescue-rover) | ESP32-CAM · Arduino Nano telemetry · Sensor monitoring · Rover control |
-| 06 | [Underground Mine Safety Rescue Rover](https://github.com/Karuppasamy-Azhagar/underground-mine-safety-rescue-rover) | ESP32-S3 · Camera · Environmental sensing · Ultrasonic scanning · Experimental mapping |
+| 05 | [IoT Based Smart Surveillance and Rescue Rover](https://github.com/Karuppasamy-Azhagar/smart-surveillance-rescue-rover) | ESP32-CAM · Arduino Nano · Sensor monitoring · Rover control |
+| 06 | [Underground Mine Safety Rescue Rover](https://github.com/Karuppasamy-Azhagar/underground-mine-safety-rescue-rover) | ESP32-S3 · Camera · Environmental sensing · Prototype development |
 
-## Additional Technical Interests
+## Learning Focus
 
-Advanced Embedded C · Microcontroller peripherals · Timers and interrupts · FreeRTOS · CSS · JavaScript · Responsive web dashboards · Embedded debugging and testing
+Embedded C · Microcontroller peripherals · Sensor interfacing · Firmware development · Embedded debugging · IoT applications
 
-## Achievements
+## Achievement
 
-- First Prize – Paper Presentation
-- Recognition at a project expo
+- Second Prize – Project Expo
 
 ## Areas of Interest
 
@@ -56,4 +55,4 @@ Embedded Systems · Firmware Development · IoT · Robotics · Microcontroller A
 
 ---
 
-*Building practical projects and continuously strengthening my embedded systems knowledge.*
+*Learning through hands-on projects and steadily developing practical embedded systems skills.*
