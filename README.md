@@ -37,13 +37,25 @@ I am a second-year Electronics and Communication Engineering student interested 
 | 05 | [IoT Based Smart Surveillance and Rescue Rover](https://github.com/Karuppasamy-Azhagar/smart-surveillance-rescue-rover) | ESP32-CAM · Arduino Nano · Sensor monitoring · Rover control |
 | 06 | [Underground Mine Safety Rescue Rover](https://github.com/Karuppasamy-Azhagar/underground-mine-safety-rescue-rover) | ESP32-S3 · Camera · Environmental sensing · Prototype development |
 
+## Achievements & Awards
+
+- **1st Prize – Paper Presentation**, SPRING FEST 2K26 – BLOOM, a national-level technical symposium.
+- **2nd Prize – Project Expo**, KPR College, for the *IoT-Based Smart Surveillance and Rescue Rover* project.
+- **2nd Prize – College Project Expo**, for the *IoT-Based Surveillance Car* project.
+
+## Certifications & Training
+
+| Program | Organization | Date / Details |
+|---|---|---|
+| Inplant Training – Embedded Systems | CodeBind Technologies, Coimbatore | 26–30 November 2026 |
+| Corporate Training Test – Placement Aptitude | CodeBind Technologies, Coimbatore | 26 November 2026 |
+| One-Day Workshop – Human Resources | CodeBind Technologies, Coimbatore | 26 November 2026 |
+| Free Embedded Systems Course | Simplilearn SkillUp | Certificate dated 11 April 2026 |
+| Honours Diploma in Computer Application (HDCA) | MRC Computers, Alangudi | 4 April 2025 – 4 April 2026 |
+
 ## Learning Focus
 
 Embedded C · Microcontroller peripherals · Sensor interfacing · Firmware development · Embedded debugging · IoT applications
-
-## Achievement
-
-- Second Prize – Project Expo
 
 ## Areas of Interest
 
