@@ -1,45 +1,58 @@
-# Hi, I'm Karuppasamy Azhagar 👋
+# Karuppasamy Azhagar
 
-**Electronics and Communication Engineering | Embedded Systems | IoT**
+### Embedded Systems | Firmware Development | IoT & Robotics
 
-I enjoy building practical hardware-software projects using microcontrollers, sensors, wireless communication and robotics.
+Electronics and Communication Engineering graduate focused on building practical embedded systems that connect microcontrollers, sensors, actuators and web-based interfaces. Interested in firmware development, hardware–software integration and real-world IoT applications.
 
-- 🔭 Focus: Embedded Systems, Firmware and IoT
-- 🤖 Hardware: Arduino, ESP32, ESP32-CAM, ESP32-S3, sensors and motor drivers
-- 💻 Programming: C, Embedded C, Python, HTML and SQL
-- 🧰 Tools: Arduino IDE, Git and GitHub
-- 🎯 Goal: Build reliable real-world embedded technology.
+---
 
 ## Technical Skills
 
-| Area | Skills |
+| Category | Technologies |
 |---|---|
 | Programming | C, Embedded C, Python |
-| Web | HTML |
-| Embedded platforms | Arduino, ESP32, ESP32-CAM, ESP32-S3 |
-| Hardware integration | Sensors, motor drivers, relays, displays, servos |
-| Tools | Arduino IDE, Git, GitHub, Microsoft Office |
+| Microcontroller platforms | Arduino UNO, Arduino Nano, ESP32, ESP32-CAM, ESP32-S3 |
+| Hardware interfacing | GPIO, PWM, ADC, sensor interfacing, servo and DC motor control |
+| Communication | UART, I²C, SPI, Bluetooth, Wi-Fi |
+| Web interface | HTML; browser-based control dashboards |
+| Development tools | Arduino IDE, Git, GitHub |
+| Project areas | Embedded firmware, IoT, camera streaming, robotics and sensor monitoring |
 
-## Projects
+*Board variants are listed separately because ESP32, ESP32-CAM and ESP32-S3 are different development-board/platform configurations used for different project requirements.*
 
-| # | Project | Focus |
+## Featured Projects
+
+| # | Project | Platform / Focus |
 |---|---|---|
-| 1 | [Ultrasonic Mini Radar](https://github.com/Karuppasamy-Azhagar/arduino-mini-radar) | Arduino UNO, HC-SR04, servo scanning and Processing radar visualization |
-| 2 | [ESP32-CAM Web Server](https://github.com/Karuppasamy-Azhagar/esp32-cam-web-server) | Wi-Fi live camera streaming and browser snapshots |
-| 3 | [IoT Surveillance Car](https://github.com/Karuppasamy-Azhagar/esp32-iot-surveillance-car) | ESP32-CAM, browser-based movement control and pan/tilt camera |
-| 4 | [Bluetooth Smart Fan](https://github.com/Karuppasamy-Azhagar/bluetooth-smart-fan) | Arduino, Bluetooth serial control, relay and TFT status display |
-| 5 | [IoT Based Smart Surveillance and Rescue Rover](https://github.com/Karuppasamy-Azhagar/smart-surveillance-rescue-rover) | ESP32-CAM dashboard, Arduino Nano sensor telemetry and rover control |
-| 6 | [Underground Mine Safety Rescue Rover](https://github.com/Karuppasamy-Azhagar/underground-mine-safety-rescue-rover) | ESP32-S3 camera rover, environmental sensors, ultrasonic scanning and experimental mapping |
+| 01 | [Ultrasonic Mini Radar](https://github.com/Karuppasamy-Azhagar/arduino-mini-radar) | Arduino UNO · HC-SR04 · Servo scanning · Processing visualization |
+| 02 | [ESP32-CAM Web Server](https://github.com/Karuppasamy-Azhagar/esp32-cam-web-server) | ESP32-CAM · Wi-Fi camera streaming · Browser interface |
+| 03 | [IoT Surveillance Car](https://github.com/Karuppasamy-Azhagar/esp32-iot-surveillance-car) | ESP32-CAM · Remote movement control · Camera pan/tilt |
+| 04 | [Bluetooth Smart Fan](https://github.com/Karuppasamy-Azhagar/bluetooth-smart-fan) | Arduino · Bluetooth serial communication · Relay · TFT display |
+| 05 | [IoT Based Smart Surveillance and Rescue Rover](https://github.com/Karuppasamy-Azhagar/smart-surveillance-rescue-rover) | ESP32-CAM · Arduino Nano telemetry · Sensor monitoring · Rover control |
+| 06 | [Underground Mine Safety Rescue Rover](https://github.com/Karuppasamy-Azhagar/underground-mine-safety-rescue-rover) | ESP32-S3 · Camera · Environmental sensing · Ultrasonic scanning · Experimental mapping |
+
+Each repository contains project-specific source files and documentation. Refer to the individual README for the exact hardware configuration and implementation details.
 
 ## Achievements
 
 - First Prize – Paper Presentation
-- Project Expo participation and recognition
+- Recognition at a project expo
 
-## Connect
+## Current Learning Focus
+
+- Improving Embedded C and structured firmware development
+- Strengthening microcontroller peripherals and serial communication
+- Learning CSS and JavaScript to build more polished, responsive dashboards
+- Improving debugging, testing and technical documentation
+
+## Professional Interests
+
+Embedded Firmware · IoT Development · Microcontroller Applications · Robotics · Hardware–Software Integration
+
+## Contact
 
 - GitHub: [Karuppasamy-Azhagar](https://github.com/Karuppasamy-Azhagar)
 
 ---
 
-⭐ Learning, building and improving through hands-on embedded projects.
+*Building, testing and documenting embedded projects through hands-on learning.*
