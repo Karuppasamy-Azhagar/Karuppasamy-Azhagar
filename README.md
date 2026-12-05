@@ -1,8 +1,8 @@
 # Karuppasamy Azhagar
 
-### Second-Year ECE Student | Embedded Systems | IoT & Robotics
+### Electronics and Communication Engineering Graduate | Embedded Systems | IoT & Robotics
 
-I am a second-year Electronics and Communication Engineering (ECE) student interested in embedded systems, microcontrollers, firmware development and IoT-based applications. I enjoy building hands-on projects that combine hardware, sensors, wireless connectivity and browser-based interfaces.
+I am an Electronics and Communication Engineering (ECE) graduate focused on embedded systems, microcontrollers, firmware development and IoT-based applications. I build hands-on projects that combine hardware, sensors, wireless connectivity and browser-based interfaces.
 
 ---
 
