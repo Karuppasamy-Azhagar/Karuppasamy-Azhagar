@@ -41,7 +41,7 @@ I am a second-year Electronics and Communication Engineering student interested 
 
 - **1st Prize – Paper Presentation**, SPRING FEST 2K26 – BLOOM, a national-level technical symposium.
 - **2nd Prize – Project Expo**, KPR College, for the *IoT-Based Smart Surveillance and Rescue Rover* project.
-- **2nd Prize – College Project Expo**, for the *IoT-Based Surveillance Car* project.
+- **2nd Prize – P.A College Project Expo**, for the *IoT-Based Surveillance Car* project.
 
 ## Certifications & Training
 
