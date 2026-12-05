@@ -1,43 +1,45 @@
-Hi, I'm Karuppasamy Azhagar 👋
+# Hi, I'm Karuppasamy Azhagar 👋
 
-Electronics and Communication Engineering | Embedded Systems | IoT Developer
+**Electronics and Communication Engineering | Embedded Systems | IoT**
 
-I'm an ECE student passionate about building practical projects using Embedded Systems, IoT, Microcontrollers, and Robotics.
+I enjoy building practical hardware-software projects using microcontrollers, sensors, wireless communication and robotics.
 
-- 🔭 Interested in Embedded Systems and IoT
-- 🤖 Working with ESP32, Arduino and Sensors
-- 💻 Programming: C, Embedded C, Python
-- 🌱 Learning hardware and software integration
-- 🎯 Goal: Build innovative real-world technology solutions
+- 🔭 Focus: Embedded Systems, Firmware and IoT
+- 🤖 Hardware: Arduino, ESP32, ESP32-CAM, ESP32-S3, sensors and motor drivers
+- 💻 Programming: C, Embedded C, Python, HTML and SQL
+- 🧰 Tools: Arduino IDE, Git and GitHub
+- 🎯 Goal: Build reliable real-world embedded technology.
 
-🛠️ Technical Skills
+## Technical Skills
 
-Programming: C, Python, HTML, SQL
+| Area | Skills |
+|---|---|
+| Programming | C, Embedded C, Python |
+| Web | HTML |
+| Embedded platforms | Arduino, ESP32, ESP32-CAM, ESP32-S3 |
+| Hardware integration | Sensors, motor drivers, relays, displays, servos |
+| Tools | Arduino IDE, Git, GitHub, Microsoft Office |
 
-Hardware & Embedded: Arduino, ESP32, ESP32-CAM, Sensors, Motor Drivers
+## Projects
 
-Tools: Arduino IDE, Git, GitHub, Microsoft Office
+| # | Project | Focus |
+|---|---|---|
+| 1 | [Ultrasonic Mini Radar](https://github.com/Karuppasamy-Azhagar/arduino-mini-radar) | Arduino UNO, HC-SR04, servo scanning and Processing radar visualization |
+| 2 | [ESP32-CAM Web Server](https://github.com/Karuppasamy-Azhagar/esp32-cam-web-server) | Wi-Fi live camera streaming and browser snapshots |
+| 3 | [IoT Surveillance Car](https://github.com/Karuppasamy-Azhagar/esp32-iot-surveillance-car) | ESP32-CAM, browser-based movement control and pan/tilt camera |
+| 4 | [Bluetooth Smart Fan](https://github.com/Karuppasamy-Azhagar/bluetooth-smart-fan) | Arduino, Bluetooth serial control, relay and TFT status display |
+| 5 | [IoT Based Smart Surveillance and Rescue Rover](https://github.com/Karuppasamy-Azhagar/smart-surveillance-rescue-rover) | ESP32-CAM dashboard, Arduino Nano sensor telemetry and rover control |
+| 6 | [Underground Mine Safety Rescue Rover](https://github.com/Karuppasamy-Azhagar/underground-mine-safety-rescue-rover) | ESP32-S3 camera rover, environmental sensors, ultrasonic scanning and experimental mapping |
 
-🚀 My Projects
-
-1. ESP32-CAM Web Server
-2. IoT Based Surveillance Car
-3. Bluetooth Controlled Smart Fan
-4. Smart Surveillance and Rescue Rover 
-5. Underground Mine Safety Rescue Rover
-6. Mini Radar System
-
-🏆 Achievements
+## Achievements
 
 - First Prize – Paper Presentation
-- Project Expo Participation and Recognition
+- Project Expo participation and recognition
 
-📊 GitHub Statistics
+## Connect
 
-📫 Connect With Me
-
-- GitHub: "https://github.com/Karuppasamy-Azhagar" (https://github.com/Karuppasamy-Azhagar)
+- GitHub: [Karuppasamy-Azhagar](https://github.com/Karuppasamy-Azhagar)
 
 ---
 
-⭐ Building, Learning and Innovating with Embedded Technology. BB
+⭐ Learning, building and improving through hands-on embedded projects.
